@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mason add:*)",
+      "Bash(mason remove:*)",
+      "Bash(dart pub get:*)",
+      "Bash(mason --version:*)",
+      "Bash(wc:*)",
+      "Bash(ls:*)",
+      "Bash(diff:*)",
+      "Bash(grep:*)"
+    ]
+  }
+}

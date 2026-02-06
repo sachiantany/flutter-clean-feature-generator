@@ -1,0 +1,28 @@
+name: flutter_feature_crud
+description: A Flutter Clean Architecture + BLoC CRUD feature generator
+version: 1.0.0
+environment:
+  mason: ">=0.1.0 <1.0.0"
+
+vars:
+  feature_name:
+    type: string
+    description: Name of the feature (e.g., dealers, users, products)
+    prompt: What is the feature name?
+
+  fields:
+    type: string
+    description: Entity fields in format "field1:type1 field2:type2" (default type is String)
+    prompt: What are the entity fields? (e.g., "id:int name email isActive:bool")
+
+  use_drift:
+    type: boolean
+    description: Use Drift (formerly Moor) for database
+    default: true
+    prompt: Use Drift for database?
+
+  include_sync:
+    type: boolean
+    description: Include sync functionality with remote API
+    default: false
+    prompt: Include sync functionality?

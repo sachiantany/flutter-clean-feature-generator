@@ -1,0 +1,31 @@
+# Mason
+.mason/
+
+# Dart & Flutter
+*.dart_tool/
+.packages
+.pub/
+build/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.config.dart
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
